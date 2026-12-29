@@ -176,6 +176,8 @@
         },
         "patch_app": {
             "title": "Auto Patcher: {app}",
+            "required_version_title": "Required Snapchat version",
+            "required_version_description": "Use Snapchat {version}. Other versions may not work.",
             "ready_log": "{app} Auto Patcher is ready.",
             "install_confirmed_log": "{app} install confirmed.",
             "download_recommended_status": "Downloading recommended {app} version ({version})...",
@@ -442,6 +444,8 @@
                 "update_skip_reset_subtitle": "Skipped version: {version}",
                 "update_skip_reset_toast": "Skipped update will be offered again",
                 "auto_update_check": "Auto Update Check",
+                "beta_testing_label": "Beta tests",
+                "beta_testing_description": "Receive pre-release updates from GitHub",
                 "update_check_frequency_daily": "Daily",
                 "update_check_frequency_weekly": "Weekly",
                 "update_check_frequency_monthly": "Monthly",
