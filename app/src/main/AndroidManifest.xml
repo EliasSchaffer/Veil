@@ -89,6 +89,9 @@
             android:excludeFromRecents="true"
             android:exported="false" />
         <receiver android:name=".StreaksReminder" />
+        <receiver
+            android:name=".setup.install.ApkInstallStatusReceiver"
+            android:exported="false" />
         <provider
             android:name="androidx.core.content.FileProvider"
             android:authorities="io.github.praynikita.veil.fileprovider"
